@@ -1,0 +1,106 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+.webname {
+    font-weight: bold;
+    font-size: 20px;
+    color: #000000;
+    padding: 10px 20px;
+}
+.af-banner {
+    background-color: #FFD700;
+    color: #000;
+    text-align: center;
+    padding: 15px 10px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 5px;
+    margin: 5px 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+.jobs-container {
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 0 10px;
+}
+.job-card {
+    background: white;
+    margin-bottom: 15px;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+.job-card h2 {
+    margin: 0 0 10px;
+    font-size: 18px;
+}
+.job-card p {
+    margin: 5px 0;
+    font-size: 14px;
+}
+.apply-btn {
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    display: inline-block;
+    margin-top: 10px;
+}
+.apply-btn:hover {
+    background-color: #45a049;
+}
+
+/* Hamburger menu */
+.hamburger-menu {
+    display: block;
+    position: fixed;
+    top: 10px;
+    left: 10px;
+    cursor: pointer;
+    z-index: 1000;
+}
+.hamburger-menu .bar {
+    width: 25px;
+    height: 3px;
+    background-color: #333;
+    margin: 4px 0;
+}
+.hamburger-menu .menu-content {
+    display: none;
+    position: absolute;
+    top: 30px;
+    left: 0;
+    background-color: white;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    border-radius: 5px;
+    overflow: hidden;
+}
+.hamburger-menu:hover .menu-content {
+    display: block;
+}
+.hamburger-menu .menu-content a {
+    display: block;
+    padding: 10px 20px;
+    text-decoration: none;
+    color: #333;
+}
+.hamburger-menu .menu-content a:hover {
+    background-color: #f4f4f4;
+}
+
+@media (max-width: 600px) {
+    .job-card h2 {
+        font-size: 16px;
+    }
+    .job-card p {
+        font-size: 13px;
+    }
+    .apply-btn {
+        padding: 8px 16px;
+    }
+}
